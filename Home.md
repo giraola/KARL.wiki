@@ -7,8 +7,14 @@ KARL is available thought GitHub repository.
 
 ## Initialization
 
-Once KARL is properly installed, the function **initializeKARL()** needs to be ran just one time for generating the R objects that store the classification models and databases. This first step can take several minutes.
+Once KARL is properly installed, the function (`initializeKARL()`) needs to be ran just one time for generating the R objects that store the classification models and databases. This first step can take several minutes.
 
-    initializeKARL() 
+    initializeKARL()
+
+## Usage
+
+The full user manual that describe all practical and theoretical aspects about KARL can be found at: (https://github.com/))
+
+
 
 
