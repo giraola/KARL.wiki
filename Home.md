@@ -15,6 +15,12 @@ Once KARL is properly installed, the function (`initializeKARL()`) needs to be r
 
 The full user manual that describe all practical and theoretical aspects about KARL can be found by following this [[link|https://github.com/giraola/KARL/blob/master/inst/userguide.pdf]].
 
+## Citation
+
+KARL's paper is currently under review. We have submitted the manuscript's preprint to bioRxiv:
+
+Iraola G, Naya H (2016) Wedding higher taxonomic ranks with metabolic signatures coded in prokaryotic genomes. bioRxiv. [[doi:http://dx.doi.org/xx.xxxx/xxxxxx|https://biorxiv.org]]
+
 
 
 
