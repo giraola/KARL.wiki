@@ -13,7 +13,8 @@ Once KARL is properly installed, the function (`initializeKARL()`) needs to be r
 
 ## Usage
 
-The full user manual that describe all practical and theoretical aspects about KARL can be found at: https://github.com/giraola/KARL/blob/master/inst/userguide.pdf
+The full user manual that describe all practical and theoretical aspects about KARL can be found by following this [[link|https://github.com/giraola/KARL/blob/master/inst/userguide.pdf]].
+
 
 
 
