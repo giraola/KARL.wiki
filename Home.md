@@ -9,7 +9,7 @@ KARL is available thought GitHub repository.
 
 Once KARL is properly installed it needs to be initialized just one time for generating the R objects that store the classification models and databases. **This first step can take several minutes**.
 
-Just run the following function the first time (**NOT** need to run again when a new R session is started):
+Just run the following function the first time (**DON'T** need to run again each session):
 
     initializeKARL()
 
