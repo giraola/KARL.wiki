@@ -21,7 +21,7 @@ The full user manual that describe all practical and theoretical aspects about K
 
 KARL's paper is currently under review. We have submitted the manuscript's preprint to bioRxiv:
 
-Iraola G, Naya H (2016) Wedding higher taxonomic ranks with metabolic signatures coded in prokaryotic genomes. bioRxiv. [[doi:http://dx.doi.org/xx.xxxx/xxxxxx|http://biorxiv.org]]
+Iraola G, Naya H (2016) Wedding higher taxonomic ranks with metabolic signatures coded in prokaryotic genomes. bioRxiv. [[doi:http://dx.doi.org/10.1101/044115|http://biorxiv.org/content/early/2016/04/22/044115]]
 
 
 
