@@ -1,6 +1,6 @@
 # Welcome to the KARL wiki!
 ## Installation
-KARL is available thought GitHub repository.
+KARL is currently available at GitHub repository.
 
     library(devtools)
     install_github('giraola/KARL')
