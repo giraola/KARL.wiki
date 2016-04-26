@@ -15,7 +15,7 @@ Just run the following function the first time (**DON'T** need to run again each
 
 ## Usage
 
-The full user manual that describe all practical and theoretical aspects about KARL can be found by following this [[link|http://github.com/giraola/KARL/blob/master/inst/userguide.pdf]].
+The full user manual that describe all practical and theoretical aspects about KARL can be found by following this [[link|https://github.com/giraola/KARL/blob/master/userguide.pdf]].
 
 ## Citation
 
